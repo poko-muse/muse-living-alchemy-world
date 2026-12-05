@@ -12,13 +12,13 @@
       "inventory": [
         {
           "material_id": "mat_001",
-          "stock": 17,
-          "price": 2
+          "stock": 18,
+          "price": 1
         },
         {
           "material_id": "mat_002",
-          "stock": 15,
-          "price": 4
+          "stock": 14,
+          "price": 5
         },
         {
           "material_id": "mat_012",
@@ -44,8 +44,8 @@
         },
         {
           "material_id": "mat_007",
-          "stock": 12,
-          "price": 19
+          "stock": 10,
+          "price": 20
         }
       ]
     }
