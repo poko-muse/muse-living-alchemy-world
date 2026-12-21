@@ -22,8 +22,8 @@
         },
         {
           "material_id": "mat_012",
-          "stock": 7,
-          "price": 12
+          "stock": 6,
+          "price": 13
         }
       ]
     },
@@ -34,17 +34,17 @@
       "inventory": [
         {
           "material_id": "mat_004",
-          "stock": 2,
-          "price": 15
+          "stock": 3,
+          "price": 14
         },
         {
           "material_id": "mat_006",
-          "stock": 8,
-          "price": 17
+          "stock": 7,
+          "price": 18
         },
         {
           "material_id": "mat_007",
-          "stock": 14,
+          "stock": 13,
           "price": 14
         }
       ]
