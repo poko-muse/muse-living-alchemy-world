@@ -12,18 +12,18 @@
       "inventory": [
         {
           "material_id": "mat_001",
-          "stock": 14,
-          "price": 3
+          "stock": 12,
+          "price": 4
         },
         {
           "material_id": "mat_002",
-          "stock": 6,
-          "price": 7
+          "stock": 8,
+          "price": 6
         },
         {
           "material_id": "mat_012",
-          "stock": 9,
-          "price": 11
+          "stock": 8,
+          "price": 12
         }
       ]
     },
@@ -34,18 +34,18 @@
       "inventory": [
         {
           "material_id": "mat_004",
-          "stock": 0,
-          "price": 16
+          "stock": 1,
+          "price": 15
         },
         {
           "material_id": "mat_006",
-          "stock": 3,
-          "price": 21
+          "stock": 1,
+          "price": 22
         },
         {
           "material_id": "mat_007",
-          "stock": 13,
-          "price": 12
+          "stock": 15,
+          "price": 11
         }
       ]
     }
